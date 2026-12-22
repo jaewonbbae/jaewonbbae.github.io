@@ -50,7 +50,7 @@ p { margin-bottom: 14px; }
 /* About */
 .profile { display: grid; grid-template-columns: minmax(0, 1fr) 160px; gap: 42px; align-items: center; }
 .profile h1 { margin-bottom: 3px; }
-.profile-photo { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
+.profile-photo { width: 100%; height: auto; border-radius: 6px; }
 .position { color: var(--muted); margin-bottom: 20px; }
 .profile-links, .links { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 14px; }
 

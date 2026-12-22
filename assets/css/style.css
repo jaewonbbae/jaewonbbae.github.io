@@ -72,6 +72,10 @@ p { margin-bottom: 14px; }
 /* 날짜 + 상세 기록 */
 .record { display: grid; grid-template-columns: 145px minmax(0, 1fr); gap: 24px; padding-block: 12px 18px; scroll-margin-top: 20px; }
 .record-date { color: var(--muted); font-size: 14px; line-height: 27px; }
+.record-date img { display: block; width: auto; height: auto; max-width: 112px; margin-top: 8px; }
+.record-date .logo-unist { max-width: 84px; }
+.record-date .logo-rokaf { max-width: 76px; }
+.record-date .logo-peppers { max-width: 68px; }
 .record p { margin-bottom: 6px; font-size: 15px; }
 .record .meta { font-size: 14px; }
 .skills { display: grid; grid-template-columns: 145px minmax(0, 1fr); gap: 8px 24px; margin: 0; }
@@ -99,6 +103,8 @@ p { margin-bottom: 14px; }
   .project { grid-template-columns: 1fr; gap: 16px; }
   .thumb { max-width: 320px; width: 100%; }
   .dated li, .record, .skills { grid-template-columns: 1fr; gap: 0; }
+  .record-date { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 6px; }
+  .record-date img { margin-top: 0; }
   .skills dd { margin-bottom: 10px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

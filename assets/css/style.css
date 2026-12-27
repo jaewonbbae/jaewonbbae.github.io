@@ -34,7 +34,8 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font: 16px/1.75 -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Segoe UI', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+  font: 16px/1.75 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Segoe UI', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+  letter-spacing: -.01em;
   word-break: keep-all;
   overflow-wrap: break-word;
 }
@@ -75,7 +76,7 @@ p { margin-bottom: 14px; }
 .more { margin-top: 18px; }
 
 /* About */
-.name { font-size: 48px; font-weight: 300; line-height: 1.15; letter-spacing: -.02em; margin-bottom: 40px; }
+.name { font-size: 48px; font-weight: 300; line-height: 1.15; letter-spacing: -.03em; margin-bottom: 40px; }
 .name strong { font-weight: 700; }
 .profile { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 48px; align-items: start; }
 .profile-side { text-align: center; }
